@@ -9,3 +9,13 @@ START_CHARGE_THRESH_BAT0=40
 STOP_CHARGE_THRESH_BAT0=80
 
 sudo systemctl restart tlp
+
+
+
+# Charge now full
+sudo tlp fullcharge BAT0
+
+# Charge now to theres hold
+sudo tlp chargeonce BAT0
+
+
