@@ -1,0 +1,17 @@
+# Profile in konsole and font increase
+
+mkdir -p ~/.local/share/konsole && printf '[General]\nName=Peter\nParent=FALLBACK/\n\n[Appearance]\nFont=Hack,12,-1,5,50,0,0,0,0,0\n' > ~/.local/share/konsole/Peter.profile && kwriteconfig6 --file konsolerc --group "Desktop Entry" --key DefaultProfile Peter.profile
+
+
+
+# Bulgarian > English in konsole
+
+nano ~/.bashrc
+## add
+export LANG=en_US.UTF-8
+export LANGUAGE=en_US
+export LC_ALL=en_US.UTF-8
+
+source ~/.bashrc
+
+## Restart konsole
